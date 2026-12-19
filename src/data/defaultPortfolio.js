@@ -35,7 +35,7 @@ export const DEFAULT_PORTFOLIO_DATA = {
     bio: "I'm a passionate software developer specializing in building exceptional digital experiences with modern technologies.",
     primaryCta: 'View My Work',
     secondaryCta: 'Download CV',
-    cvUrl: '/cv/Kamalesh-Jalua_FullStack_resume.pdf',
+    cvUrl: '/cv/Kamalesh-Jalua_resume.pdf',
     cvFileName: 'Kamalesh-Jalua_resume.pdf',
     techLabel: 'TECHNOLOGIES I WORK WITH',
     profileImage: '/images/IMG_20261028_110432.png',
